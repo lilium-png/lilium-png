@@ -12,9 +12,9 @@
 
 <br>
 
-<a href="https://ancoros.netlify.app/"><img src="https://img.shields.io/badge/AncorOS-Linux%20%2B%20Angelcore-b8dbcF?style=for-the-badge&labelColor=24232b" alt="AncorOS"></a>
-<a href="https://github.com/lilium-png/Cobarnet"><img src="https://img.shields.io/badge/Cobarnet-music%20player-d8c5ef?style=for-the-badge&labelColor=24232b" alt="Cobarnet"></a>
-<a href="https://github.com/lilium-png/mafia-site"><img src="https://img.shields.io/badge/Mafia-multiplayer%20game-e7bacb?style=for-the-badge&labelColor=24232b" alt="Mafia"></a>
+<a href="https://ancoros.netlify.app/"><img src="https://img.shields.io/badge/AncorOS-Linux%20%2B%20Angelcore-6b625b?style=for-the-badge&labelColor=f2ece8" alt="AncorOS"></a>
+<a href="https://t.me/lilyvpnchannel"><img src="https://img.shields.io/badge/LilyVPN-VLESS%20VPN-8a8078?style=for-the-badge&labelColor=f2ece8" alt="LilyVPN"></a>
+<a href="https://github.com/lilium-png/mafia-site"><img src="https://img.shields.io/badge/Mafia-multiplayer%20game-8a8078?style=for-the-badge&labelColor=f2ece8" alt="Mafia"></a>
 
 </div>
 
@@ -41,13 +41,13 @@
 </td>
 <td width="50%" valign="top">
 
-### Cobarnet
+### LilyVPN
 
-Музыкальный плеер на Flutter для Windows и Android. Поиск и потоковое воспроизведение, аккаунты и библиотека, офлайн-режим со скачанными треками. Windows EXE и Android APK собраны.
+Собственный VPN на протоколе VLESS. Удобный и недорогой: подписка вставляется в Hiddify, Happ или другой VLESS-клиент — и интернет работает.
 
-`Flutter` `Dart` `Windows` `Android`
+`VLESS` `Hiddify` `Happ`
 
-[Сайт](https://cobarnet.netlify.app/) · [Веб-плеер](https://web-cobarnet.netlify.app/)
+[Telegram-канал](https://t.me/lilyvpnchannel)
 
 </td>
 </tr>
@@ -72,6 +72,17 @@
 `HTML` `CSS` `JavaScript` `Canvas`
 
 [Портфолио и проекты](https://lilium.site/) · [GitHub](https://github.com/lilium-png?tab=repositories)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Cobarnet — закрыт
+
+Был локальным музыкальным плеером на Flutter для Windows и Android: поиск через MusicAPI, онбординг при первом запуске, локальные аккаунты и офлайн-режим со скачанными треками. Проект закрыт в ноябре 2026 года.
+
+`Flutter` `Dart` `Windows` `Android`
 
 </td>
 </tr>
@@ -102,18 +113,18 @@
 
 <div align="center">
 
-<a href="https://github.com/lilium-png"><img height="165" src="https://github-readme-stats.vercel.app/api?username=lilium-png&show_icons=true&hide_border=true&bg_color=17151c&title_color=cbb8ec&text_color=d7d0de&icon_color=a9d8cc&rank_icon=github" alt="GitHub profile statistics"></a>
-<a href="https://github.com/lilium-png?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lilium-png&layout=compact&hide_border=true&bg_color=17151c&title_color=cbb8ec&text_color=d7d0de" alt="Most used languages"></a>
+<a href="https://github.com/lilium-png"><img height="165" src="https://github-readme-stats.vercel.app/api?username=lilium-png&show_icons=true&hide_border=true&bg_color=faf7f4&title_color=6b625b&text_color=1c1714&icon_color=6b625b&rank_icon=github" alt="GitHub profile statistics"></a>
+<a href="https://github.com/lilium-png?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lilium-png&layout=compact&hide_border=true&bg_color=faf7f4&title_color=6b625b&text_color=1c1714" alt="Most used languages"></a>
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lilium-png&bg_color=17151c&color=d7d0de&line=a9d8cc&point=cbb8ec&area=true&area_color=796899&hide_border=true" alt="Contribution activity graph" width="100%">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lilium-png&bg_color=faf7f4&color=1c1714&line=6b625b&point=6b625b&area=true&area_color=e6ddd6&hide_border=true" alt="Contribution activity graph" width="100%">
 
 </div>
 
 ## Сейчас
 
-- Развиваю AncorOS и приложения Cobarnet и Mafia.
+- Развиваю AncorOS, LilyVPN и Mafia.
 - Делаю веб-интерфейсы выразительными, сохраняя их быстрыми и удобными.
 - Изучаю Linux, сети и архитектуру операционных систем на практике.
 
