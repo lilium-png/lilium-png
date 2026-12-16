@@ -1,39 +1,10 @@
 {
- "key": "accce396",
+ "key": "b43d5197",
  "stars": 0,
  "contributions": 16,
  "repos": 2,
  "followers": 0,
- "languages": [
-  [
-   "Dart",
-   1017365
-  ],
-  [
-   "HTML",
-   354712
-  ],
-  [
-   "CSS",
-   79202
-  ],
-  [
-   "JavaScript",
-   52043
-  ],
-  [
-   "C++",
-   20559
-  ],
-  [
-   "CMake",
-   12034
-  ],
-  [
-   "Swift",
-   934
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -130,11 +101,7 @@
     "day": 16,
     "today": true
    },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
+   null,
    null,
    null
   ]
