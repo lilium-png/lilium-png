@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "login": "lilium-png",
+  "seed": "#A26769",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Привет, я",
+    "name": "lilium.png",
+    "subtitle": "Собираю системы, приложения и маленькие миры в браузере.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Россия"
+      },
+      {
+        "icon": "code",
+        "label": "Flutter · Linux · Web"
+      }
+    ]
+  },
+  "about": {
+    "title": "Обо мне",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Разработчик AncorOS и приложений"
+      },
+      {
+        "icon": "terminal",
+        "label": "Linux · GNOME · Wayland"
+      },
+      {
+        "icon": "palette",
+        "label": "Angelcore и Material 3 Expressive"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "Довожу проекты до рабочего состояния"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Стек",
+    "groups": [
+      {
+        "title": "Приложения",
+        "items": [
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:dart",
+            "label": "Dart"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Linux и веб",
+        "items": [
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          }
+        ]
+      },
+      {
+        "title": "Инструменты",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "AncorOS",
+      "lilium-png"
+    ],
+    "overrides": {
+      "AncorOS": {
+        "text": "Кастомный Linux-дистрибутив на Ubuntu 26.04 LTS: GNOME 50, Wayland, оформление Angelcore и автонастройка при первой загрузке.",
+        "icon": "brand:linux",
+        "shape": "flower"
+      },
+      "lilium-png": {
+        "text": "Этот профиль: Material 3 Expressive, карточки проектов и статистика, которая обновляется каждый час.",
+        "icon": "palette",
+        "shape": "cookie"
+      }
+    },
+    "empty": "Описания пока нет.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Активность на GitHub",
+    "stars": "Звёзд получено",
+    "contributions": "Вкладов за год",
+    "repos": "Публичных репо",
+    "followers": "Подписчиков",
+    "calendar": "Последние 21 день",
+    "weekdays": "ВПВСЧПС",
+    "languages": "Языки в моих репозиториях",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Серия",
+    "current": "Текущая серия",
+    "longest": "Рекорд за год",
+    "days": "дн."
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/lilyvpnchannel"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@lilium.png"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/lilium-png"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Мой сайт",
+        "url": "https://lilium.site/",
+        "style": "filled"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "AncorOS",
+        "url": "https://ancoros.netlify.app/",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "Все репозитории",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
