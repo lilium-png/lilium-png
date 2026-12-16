@@ -1,5 +1,5 @@
 {
- "key": "5a462bbd",
+ "key": "162316e6",
  "stars": 0,
  "contributions": 20,
  "repos": 6,
@@ -7,11 +7,11 @@
  "languages": [
   [
    "Dart",
-   1302386
+   285021
   ],
   [
    "HTML",
-   354712
+   203326
   ],
   [
    "Rust",
@@ -23,15 +23,15 @@
   ],
   [
    "JavaScript",
-   52043
+   51289
   ],
   [
    "C++",
-   39929
+   19370
   ],
   [
    "CMake",
-   29869
+   17835
   ]
  ],
  "days": [
@@ -126,21 +126,17 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 16,
     "today": true
    },
-   {
-    "c": 1,
-    "day": 17,
-    "today": false
-   },
+   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [],
