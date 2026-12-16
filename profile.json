@@ -120,6 +120,7 @@
     "source": "manual",
     "repos": [
       "AncorOS",
+      "WardYou",
       "lilium-png"
     ],
     "overrides": {
@@ -127,6 +128,11 @@
         "text": "Кастомный Linux-дистрибутив на Ubuntu 26.04 LTS: GNOME 50, Wayland, оформление Angelcore и автонастройка при первой загрузке.",
         "icon": "brand:linux",
         "shape": "flower"
+      },
+      "WardYou": {
+        "text": "Полностью локальный оффлайн-сканер безопасности и аудитор Windows: Flutter-интерфейс, Rust-ядро, SHA-256, карантин AES-256-GCM и ноль сетевых запросов.",
+        "icon": "brand:rust",
+        "shape": "clover"
       },
       "lilium-png": {
         "text": "Этот профиль: Material 3 Expressive, карточки проектов и статистика, которая обновляется каждый час.",
