@@ -1,8 +1,8 @@
 {
- "key": "162316e6",
+ "key": "7bccff66",
  "stars": 0,
- "contributions": 20,
- "repos": 6,
+ "contributions": 17,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
@@ -10,20 +10,8 @@
    285021
   ],
   [
-   "HTML",
-   203326
-  ],
-  [
    "Rust",
    139940
-  ],
-  [
-   "CSS",
-   79202
-  ],
-  [
-   "JavaScript",
-   51289
   ],
   [
    "C++",
@@ -32,6 +20,14 @@
   [
    "CMake",
    17835
+  ],
+  [
+   "Ruby",
+   3839
+  ],
+  [
+   "C",
+   909
   ]
  ],
  "days": [
@@ -128,9 +124,13 @@
    {
     "c": 1,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -156,33 +156,6 @@
     "security",
     "windows"
    ]
-  },
-  {
-   "name": "ancoros-site",
-   "url": "https://github.com/lilium-png/ancoros-site",
-   "text": "AncorOS website",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "mafia-site",
-   "url": "https://github.com/lilium-png/mafia-site",
-   "text": "Mafia game website",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "lilium-site",
-   "url": "https://github.com/lilium-png/lilium-site",
-   "text": "lilium.png portfolio website",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
   },
   {
    "name": "lilium-png",
