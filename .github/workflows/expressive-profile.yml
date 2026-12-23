@@ -9,6 +9,8 @@ on:
       - profile.json
       - .profile/icons.json
       - .github/workflows/expressive-profile.yml
+      - assets/avatar.png
+      - .github/scripts/replace-avatar.py
 
 permissions:
   contents: write
@@ -21,3 +23,11 @@ jobs:
       - uses: metawka/expressive-profile@v1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
+      - name: Use repository avatar
+        shell: bash
+        run: |
+          python3 .github/scripts/replace-avatar.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hero-light.svg assets/hero-dark.svg
+          git diff --cached --quiet || (git commit -m "Use repository avatar" && git push)
